@@ -15,4 +15,4 @@
 
 # … and you’re done!
 …以上で完了です！
-ブラウザを起動してhttp://username.github.io.にアクセス！
+ブラウザを起動してhttp://username.github.io.　にアクセス！
