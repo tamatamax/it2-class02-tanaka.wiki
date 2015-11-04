@@ -7,6 +7,9 @@
 # Create an index file
 
 # Commit & sync
+変更と同期
+
+リポジトリを入力したあと、変更を選択し同期ボタンをクリックする。
 
 # … and you’re done!
 …以上で完了です！
